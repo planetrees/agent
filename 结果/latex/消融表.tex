@@ -1,0 +1,23 @@
+% AUTO-GENERATED 2026-12-09 13:36
+% total_n=1299
+\begin{table*}[t]
+\centering
+\small
+\caption{Ablation (pooled, identical recorded branches; zero extra VLM calls). Keep-Right is the share of originally-correct answers that stay correct, which is the metric that matters clinically.}
+\label{tab:ablation}
+\begin{tabular}{l r r r r r}
+\toprule
+Arm & Acc & $\Delta$ & Fix & Break & Keep-Right \\
+\midrule
+{Bare} & {0.4619} & +0.00 & 0 & 0 & 1.000 \\
+{SC@3} & {0.4557} & -0.62 & 24 & 32 & 0.947 \\
+{B1 only} & {0.5227} & +6.08 & 171 & 92 & 0.847 \\
+{B2 only} & {0.5312} & +6.93 & 191 & 101 & 0.832 \\
+{Bc only} & {0.5358} & +7.39 & 178 & 82 & 0.863 \\
+{Online-only gate} & {0.4827} & +2.08 & 58 & 31 & 0.948 \\
+{Weighted gate} & {0.4734} & +1.15 & 29 & 14 & 0.977 \\
+{Legacy 4-branch} & {0.4734} & +1.15 & 31 & 16 & 0.973 \\
+\textbf{Ours (unanimity)} & \textbf{0.5127} & +5.08 & 105 & 39 & 0.935 \\
+\bottomrule
+\end{tabular}
+\end{table*}

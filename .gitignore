@@ -1,0 +1,11 @@
+*.jsonl
+*.faiss
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.log
+__pycache__/
+*.pyc

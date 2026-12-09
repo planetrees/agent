@@ -1,0 +1,17 @@
+% AUTO-GENERATED 2026-12-09 13:36
+\begin{table}[t]
+\centering
+\small
+\caption{Gate decisions. The gate changes the answer only on unanimity (Table~\ref{tab:main}); everything else keeps the bare read.}
+\label{tab:gate}
+\begin{tabular}{l r r l}
+\toprule
+Route & Count & Share & Meaning \\
+\midrule
+\texttt{B0\_fast} & 720 & 55.4\% & self-consistent + neighbours agree: skip expansion \\
+\textbf{Bvote} & 192 & 14.8\% & $\rightarrow$ adopt unanimous neighbour answer \\
+\texttt{Bvote\_confirm} & 74 & 5.7\% & neighbours agree with bare: keep it \\
+\texttt{B0\_guard} & 313 & 24.1\% & neighbours disagree: keep bare \\
+\bottomrule
+\end{tabular}
+\end{table}
